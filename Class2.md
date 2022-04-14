@@ -41,13 +41,15 @@ Represents Class2
 
 • **name**: `string` = `"Class2"`
 
+The name of the object
+
 #### Overrides
 
 [Class1](../wiki/Class1).[name](../wiki/Class1#name-1)
 
 #### Defined in
 
-[index.ts:41](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L41)
+[index.ts:41](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L41)
 
 ## Methods
 
@@ -75,7 +77,7 @@ Usage of default parameters
 
 #### Defined in
 
-[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L32)
+[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L32)
 
 ___
 
@@ -99,7 +101,7 @@ Returns `true` if objects are equal
 
 #### Defined in
 
-[index.ts:48](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L48)
+[index.ts:48](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L48)
 
 ___
 
@@ -123,7 +125,7 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L15)
+[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L15)
 
 ___
 
@@ -147,4 +149,4 @@ ___
 
 #### Defined in
 
-[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L11)
+[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L11)

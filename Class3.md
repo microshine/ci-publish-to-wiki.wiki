@@ -32,10 +32,12 @@
 
 • **name**: `string` = `"Class3"`
 
+The name of the object
+
 #### Overrides
 
 [Base](../wiki/Base).[name](../wiki/Base#name-1)
 
 #### Defined in
 
-[index.ts:54](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L54)
+[index.ts:54](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L54)
