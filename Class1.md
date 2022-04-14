@@ -48,7 +48,7 @@ The name of the object
 
 #### Defined in
 
-[index.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L9)
+[index.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L9)
 
 ## Methods
 
@@ -72,7 +72,7 @@ Usage of default parameters
 
 #### Defined in
 
-[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L32)
+[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L32)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L15)
+[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L15)
 
 ___
 
@@ -112,4 +112,4 @@ ___
 
 #### Defined in
 
-[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L11)
+[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L11)

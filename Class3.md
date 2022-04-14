@@ -40,4 +40,4 @@ The name of the object
 
 #### Defined in
 
-[index.ts:54](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L54)
+[index.ts:71](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L71)

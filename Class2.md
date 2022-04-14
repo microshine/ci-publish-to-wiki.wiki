@@ -2,6 +2,14 @@
 
 Represents Class2
 
+```asn
+CertificateTemplateOID ::= SEQUENCE {
+   templateID              OBJECT IDENTIFIER,
+   templateMajorVersion    INTEGER (0..4294967295) OPTIONAL,
+   templateMinorVersion    INTEGER (0..4294967295) OPTIONAL
+}
+```
+
 ## Hierarchy
 
 - [`Class1`](../wiki/Class1)
@@ -49,7 +57,7 @@ The name of the object
 
 #### Defined in
 
-[index.ts:41](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L41)
+[index.ts:49](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L49)
 
 ## Methods
 
@@ -77,7 +85,7 @@ Usage of default parameters
 
 #### Defined in
 
-[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L32)
+[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L32)
 
 ___
 
@@ -86,6 +94,16 @@ ___
 ▸ **isEqual**(`other`): other is Class2
 
 Compares the current object with the other object
+
+**`example`**
+Some text for the example
+```ts
+const class2 = new Class2();
+
+if (class2.isEqual(otherClass)) {
+  // do something
+}
+```
 
 #### Parameters
 
@@ -101,7 +119,7 @@ Returns `true` if objects are equal
 
 #### Defined in
 
-[index.ts:48](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L48)
+[index.ts:65](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L65)
 
 ___
 
@@ -125,7 +143,7 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L15)
+[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L15)
 
 ___
 
@@ -149,4 +167,4 @@ ___
 
 #### Defined in
 
-[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/f1c0914/src/index.ts#L11)
+[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L11)
