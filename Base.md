@@ -8,6 +8,10 @@
 
   ↳ [`Class3`](../wiki/Class3)
 
+## Implements
+
+- [`Named`](../wiki/Named)
+
 ## Table of contents
 
 ### Constructors
@@ -32,6 +36,10 @@
 
 The name of the object
 
+#### Implementation of
+
+[Named](../wiki/Named).[name](../wiki/Named#name-1)
+
 #### Defined in
 
-[index.ts:5](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L5)
+[index.ts:12](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L12)

@@ -29,6 +29,7 @@ CertificateTemplateOID ::= SEQUENCE {
 ### Methods
 
 - [default](../wiki/Class2#default-1)
+- [genericFunction](../wiki/Class2#genericfunction-1)
 - [isEqual](../wiki/Class2#isequal-1)
 - [protectedMethod](../wiki/Class2#protectedmethod-1)
 - [publicMethod](../wiki/Class2#publicmethod-1)
@@ -57,7 +58,7 @@ The name of the object
 
 #### Defined in
 
-[index.ts:49](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L49)
+[index.ts:56](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L56)
 
 ## Methods
 
@@ -85,7 +86,37 @@ Usage of default parameters
 
 #### Defined in
 
-[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L32)
+[index.ts:39](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L39)
+
+___
+
+### <a id="genericfunction-1" name="genericfunction-1"></a> genericFunction
+
+▸ **genericFunction**<`T`\>(`param`): [`GenericType`](../wiki/Exports#generictype-1)<`T`\>
+
+Generic function declaration
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends [`Base`](../wiki/Base)<`T`\> |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `param` | `T` |
+
+#### Returns
+
+[`GenericType`](../wiki/Exports#generictype-1)<`T`\>
+
+Map with preset default value
+
+#### Defined in
+
+[index.ts:80](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L80)
 
 ___
 
@@ -119,7 +150,7 @@ Returns `true` if objects are equal
 
 #### Defined in
 
-[index.ts:65](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L65)
+[index.ts:72](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L72)
 
 ___
 
@@ -143,7 +174,7 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L15)
+[index.ts:22](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L22)
 
 ___
 
@@ -167,4 +198,4 @@ ___
 
 #### Defined in
 
-[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L11)
+[index.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L18)
