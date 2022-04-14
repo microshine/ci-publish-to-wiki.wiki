@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[Printer.ts:2](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Printer.ts#L2)
+[Printer.ts:2](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Printer.ts#L2)

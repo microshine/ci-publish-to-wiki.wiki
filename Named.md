@@ -20,4 +20,4 @@ The name of the object
 
 #### Defined in
 
-[Named.ts:6](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Named.ts#L6)
+[Named.ts:6](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Named.ts#L6)
