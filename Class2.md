@@ -59,7 +59,7 @@ The name of the object
 
 #### Defined in
 
-[Class2.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class2.ts#L18)
+[Class2.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class2.ts#L18)
 
 ## Methods
 
@@ -87,15 +87,17 @@ Usage of default parameters
 
 #### Defined in
 
-[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L28)
+[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L28)
 
 ___
 
 ### <a id="genericfunction-1" name="genericfunction-1"></a> genericFunction
 
-▸ **genericFunction**<`T`\>(`param`): [`GenericType`](../wiki/Exports#generictype-1)<`T`\>
+▸ **genericFunction**<`T`\>(`defaultValue`): [`GenericType`](../wiki/Exports#generictype-1)<`T`\>
 
 Generic function declaration
+
+**`defaultvalue`** defaultValue Default value
 
 #### Type parameters
 
@@ -107,7 +109,7 @@ Generic function declaration
 
 | Name | Type |
 | :------ | :------ |
-| `param` | `T` |
+| `defaultValue` | `T` |
 
 #### Returns
 
@@ -117,7 +119,7 @@ Map with preset default value
 
 #### Defined in
 
-[Class2.ts:42](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class2.ts#L42)
+[Class2.ts:43](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class2.ts#L43)
 
 ___
 
@@ -135,7 +137,7 @@ ___
 
 #### Defined in
 
-[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Base.ts#L9)
+[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Base.ts#L9)
 
 ___
 
@@ -169,7 +171,7 @@ Returns `true` if objects are equal
 
 #### Defined in
 
-[Class2.ts:34](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class2.ts#L34)
+[Class2.ts:34](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class2.ts#L34)
 
 ___
 
@@ -193,7 +195,7 @@ ___
 
 #### Defined in
 
-[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L11)
+[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L11)
 
 ___
 
@@ -217,4 +219,4 @@ ___
 
 #### Defined in
 
-[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L7)
+[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L7)

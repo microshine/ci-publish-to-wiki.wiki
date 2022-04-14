@@ -44,7 +44,7 @@ The name of the object
 
 #### Defined in
 
-[Class3.ts:5](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class3.ts#L5)
+[Class3.ts:5](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class3.ts#L5)
 
 ## Methods
 
@@ -62,4 +62,4 @@ The name of the object
 
 #### Defined in
 
-[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Base.ts#L9)
+[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Base.ts#L9)
