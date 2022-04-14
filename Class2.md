@@ -57,7 +57,7 @@ The name of the object
 
 #### Defined in
 
-[index.ts:49](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L49)
+[index.ts:49](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L49)
 
 ## Methods
 
@@ -85,7 +85,7 @@ Usage of default parameters
 
 #### Defined in
 
-[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L32)
+[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L32)
 
 ___
 
@@ -119,7 +119,7 @@ Returns `true` if objects are equal
 
 #### Defined in
 
-[index.ts:65](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L65)
+[index.ts:65](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L65)
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L15)
+[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L15)
 
 ___
 
@@ -167,4 +167,4 @@ ___
 
 #### Defined in
 
-[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/84fe721/src/index.ts#L11)
+[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/3d3cca2/src/index.ts#L11)
