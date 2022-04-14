@@ -22,6 +22,10 @@
 
 - [name](../wiki/Base#name-1)
 
+### Methods
+
+- [getPinter](../wiki/Base#getpinter-1)
+
 ## Constructors
 
 ### <a id="constructor-1" name="constructor-1"></a> constructor
@@ -42,4 +46,18 @@ The name of the object
 
 #### Defined in
 
-[index.ts:12](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L12)
+[Base.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Base.ts#L7)
+
+## Methods
+
+### <a id="getpinter-1" name="getpinter-1"></a> getPinter
+
+▸ **getPinter**(): [`Printer`](../wiki/Printer)
+
+#### Returns
+
+[`Printer`](../wiki/Printer)
+
+#### Defined in
+
+[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Base.ts#L9)

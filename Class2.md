@@ -30,6 +30,7 @@ CertificateTemplateOID ::= SEQUENCE {
 
 - [default](../wiki/Class2#default-1)
 - [genericFunction](../wiki/Class2#genericfunction-1)
+- [getPinter](../wiki/Class2#getpinter-1)
 - [isEqual](../wiki/Class2#isequal-1)
 - [protectedMethod](../wiki/Class2#protectedmethod-1)
 - [publicMethod](../wiki/Class2#publicmethod-1)
@@ -58,7 +59,7 @@ The name of the object
 
 #### Defined in
 
-[index.ts:56](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L56)
+[Class2.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class2.ts#L18)
 
 ## Methods
 
@@ -86,7 +87,7 @@ Usage of default parameters
 
 #### Defined in
 
-[index.ts:39](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L39)
+[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L28)
 
 ___
 
@@ -116,7 +117,25 @@ Map with preset default value
 
 #### Defined in
 
-[index.ts:80](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L80)
+[Class2.ts:42](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class2.ts#L42)
+
+___
+
+### <a id="getpinter-1" name="getpinter-1"></a> getPinter
+
+▸ **getPinter**(): [`Printer`](../wiki/Printer)
+
+#### Returns
+
+[`Printer`](../wiki/Printer)
+
+#### Inherited from
+
+[Class1](../wiki/Class1).[getPinter](../wiki/Class1#getpinter-1)
+
+#### Defined in
+
+[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Base.ts#L9)
 
 ___
 
@@ -150,7 +169,7 @@ Returns `true` if objects are equal
 
 #### Defined in
 
-[index.ts:72](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L72)
+[Class2.ts:34](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class2.ts#L34)
 
 ___
 
@@ -174,7 +193,7 @@ ___
 
 #### Defined in
 
-[index.ts:22](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L22)
+[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L11)
 
 ___
 
@@ -198,4 +217,4 @@ ___
 
 #### Defined in
 
-[index.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L18)
+[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L7)

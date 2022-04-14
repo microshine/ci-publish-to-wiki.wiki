@@ -12,6 +12,7 @@
 ### Interfaces
 
 - [Named](../wiki/Named)
+- [Printer](../wiki/Printer)
 
 ### Type aliases
 
@@ -23,12 +24,14 @@
 
 Ƭ **GenericType**<`T`\>: `Record`<`string`, `T`\>
 
+Example of generic type
+
 #### Type parameters
 
-| Name |
-| :------ |
-| `T` |
+| Name | Description |
+| :------ | :------ |
+| `T` | Any type |
 
 #### Defined in
 
-[index.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L9)
+[GenericType.ts:6](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/GenericType.ts#L6)

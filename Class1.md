@@ -21,6 +21,7 @@
 ### Methods
 
 - [default](../wiki/Class1#default-1)
+- [getPinter](../wiki/Class1#getpinter-1)
 - [protectedMethod](../wiki/Class1#protectedmethod-1)
 - [publicMethod](../wiki/Class1#publicmethod-1)
 
@@ -48,7 +49,7 @@ The name of the object
 
 #### Defined in
 
-[index.ts:16](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L16)
+[Class1.ts:5](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L5)
 
 ## Methods
 
@@ -72,7 +73,25 @@ Usage of default parameters
 
 #### Defined in
 
-[index.ts:39](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L39)
+[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L28)
+
+___
+
+### <a id="getpinter-1" name="getpinter-1"></a> getPinter
+
+▸ **getPinter**(): [`Printer`](../wiki/Printer)
+
+#### Returns
+
+[`Printer`](../wiki/Printer)
+
+#### Inherited from
+
+[Base](../wiki/Base).[getPinter](../wiki/Base#getpinter-1)
+
+#### Defined in
+
+[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Base.ts#L9)
 
 ___
 
@@ -92,7 +111,7 @@ ___
 
 #### Defined in
 
-[index.ts:22](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L22)
+[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L11)
 
 ___
 
@@ -112,4 +131,4 @@ ___
 
 #### Defined in
 
-[index.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/4f4fede/src/index.ts#L18)
+[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/765053e/src/Class1.ts#L7)
