@@ -28,6 +28,7 @@ CertificateTemplateOID ::= SEQUENCE {
 
 ### Methods
 
+- [assert](../wiki/Class2#assert-1)
 - [default](../wiki/Class2#default-1)
 - [genericFunction](../wiki/Class2#genericfunction-1)
 - [getPinter](../wiki/Class2#getpinter-1)
@@ -59,9 +60,33 @@ The name of the object
 
 #### Defined in
 
-[Class2.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Class2.ts#L18)
+[Class2.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/8d614c8/src/Class2.ts#L18)
 
 ## Methods
+
+### <a id="assert-1" name="assert-1"></a> assert
+
+▸ **assert**(`data`): asserts data is Class2
+
+Validates that incoming parameter is type of [Class2](../wiki/Class2)
+
+**`throws`** Throws TypeError if `data` is not [Class2](../wiki/Class2)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | `unknown` | Any data |
+
+#### Returns
+
+asserts data is Class2
+
+#### Defined in
+
+[Class2.ts:54](https://github.com/microshine/ci-publish-to-wiki/blob/8d614c8/src/Class2.ts#L54)
+
+___
 
 ### <a id="default-1" name="default-1"></a> default
 
@@ -87,7 +112,7 @@ Usage of default parameters
 
 #### Defined in
 
-[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Class1.ts#L28)
+[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/8d614c8/src/Class1.ts#L28)
 
 ___
 
@@ -117,7 +142,7 @@ Map with preset default value
 
 #### Defined in
 
-[Class2.ts:43](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Class2.ts#L43)
+[Class2.ts:43](https://github.com/microshine/ci-publish-to-wiki/blob/8d614c8/src/Class2.ts#L43)
 
 ___
 
@@ -135,7 +160,7 @@ ___
 
 #### Defined in
 
-[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Base.ts#L9)
+[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/8d614c8/src/Base.ts#L9)
 
 ___
 
@@ -169,7 +194,7 @@ Returns `true` if objects are equal
 
 #### Defined in
 
-[Class2.ts:34](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Class2.ts#L34)
+[Class2.ts:34](https://github.com/microshine/ci-publish-to-wiki/blob/8d614c8/src/Class2.ts#L34)
 
 ___
 
@@ -193,7 +218,7 @@ ___
 
 #### Defined in
 
-[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Class1.ts#L11)
+[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/8d614c8/src/Class1.ts#L11)
 
 ___
 
@@ -217,4 +242,4 @@ ___
 
 #### Defined in
 
-[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/87bb8ee/src/Class1.ts#L7)
+[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/8d614c8/src/Class1.ts#L7)
