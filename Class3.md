@@ -38,4 +38,4 @@
 
 #### Defined in
 
-[index.ts:33](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L33)
+[index.ts:54](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L54)

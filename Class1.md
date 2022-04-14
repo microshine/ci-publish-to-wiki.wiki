@@ -20,7 +20,7 @@
 
 ### Methods
 
-- [privateMethod](../wiki/Class1#privatemethod-1)
+- [default](../wiki/Class1#default-1)
 - [protectedMethod](../wiki/Class1#protectedmethod-1)
 - [publicMethod](../wiki/Class1#publicmethod-1)
 
@@ -46,33 +46,37 @@
 
 #### Defined in
 
-[index.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L9)
+[index.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L9)
 
 ## Methods
 
-### <a id="privatemethod-1" name="privatemethod-1"></a> privateMethod
+### <a id="default-1" name="default-1"></a> default
 
-▸ **privateMethod**(`param?`): `string`
+▸ **default**(`name`, `value?`, `required?`): `void`
+
+Usage of default parameters
 
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `param` | `boolean` | `false` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `name` | `string` \| `symbol` | `undefined` | Some name |
+| `value` | `number` | `0` | Some value |
+| `required?` | `boolean` | `undefined` | Determine if `value` is required |
 
 #### Returns
 
-`string`
+`void`
 
 #### Defined in
 
-[index.ts:19](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L19)
+[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L32)
 
 ___
 
 ### <a id="protectedmethod-1" name="protectedmethod-1"></a> protectedMethod
 
-▸ **protectedMethod**(`param?`): `string`
+▸ `Protected` **protectedMethod**(`param?`): `string`
 
 #### Parameters
 
@@ -86,7 +90,7 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L15)
+[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L15)
 
 ___
 
@@ -106,4 +110,4 @@ ___
 
 #### Defined in
 
-[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L11)
+[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L11)

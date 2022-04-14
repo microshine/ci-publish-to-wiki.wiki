@@ -1,5 +1,7 @@
 # Class: Class2
 
+Represents Class2
+
 ## Hierarchy
 
 - [`Class1`](../wiki/Class1)
@@ -18,8 +20,8 @@
 
 ### Methods
 
+- [default](../wiki/Class2#default-1)
 - [isEqual](../wiki/Class2#isequal-1)
-- [privateMethod](../wiki/Class2#privatemethod-1)
 - [protectedMethod](../wiki/Class2#protectedmethod-1)
 - [publicMethod](../wiki/Class2#publicmethod-1)
 
@@ -45,57 +47,65 @@
 
 #### Defined in
 
-[index.ts:25](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L25)
+[index.ts:41](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L41)
 
 ## Methods
 
-### <a id="isequal-1" name="isequal-1"></a> isEqual
+### <a id="default-1" name="default-1"></a> default
 
-▸ **isEqual**(`data`): data is Class2
+▸ **default**(`name`, `value?`, `required?`): `void`
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `data` | `unknown` |
-
-#### Returns
-
-data is Class2
-
-#### Defined in
-
-[index.ts:27](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L27)
-
-___
-
-### <a id="privatemethod-1" name="privatemethod-1"></a> privateMethod
-
-▸ **privateMethod**(`param?`): `string`
+Usage of default parameters
 
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `param` | `boolean` | `false` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `name` | `string` \| `symbol` | `undefined` | Some name |
+| `value` | `number` | `0` | Some value |
+| `required?` | `boolean` | `undefined` | Determine if `value` is required |
 
 #### Returns
 
-`string`
+`void`
 
 #### Inherited from
 
-[Class1](../wiki/Class1).[privateMethod](../wiki/Class1#privatemethod-1)
+[Class1](../wiki/Class1).[default](../wiki/Class1#default-1)
 
 #### Defined in
 
-[index.ts:19](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L19)
+[index.ts:32](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L32)
+
+___
+
+### <a id="isequal-1" name="isequal-1"></a> isEqual
+
+▸ **isEqual**(`other`): other is Class2
+
+Compares the current object with the other object
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `other` | `unknown` | Other object |
+
+#### Returns
+
+other is Class2
+
+Returns `true` if objects are equal
+
+#### Defined in
+
+[index.ts:48](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L48)
 
 ___
 
 ### <a id="protectedmethod-1" name="protectedmethod-1"></a> protectedMethod
 
-▸ **protectedMethod**(`param?`): `string`
+▸ `Protected` **protectedMethod**(`param?`): `string`
 
 #### Parameters
 
@@ -113,7 +123,7 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L15)
+[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L15)
 
 ___
 
@@ -137,4 +147,4 @@ ___
 
 #### Defined in
 
-[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L11)
+[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/0b572b0/src/index.ts#L11)
