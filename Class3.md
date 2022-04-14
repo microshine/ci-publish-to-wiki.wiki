@@ -18,7 +18,7 @@
 
 ## Constructors
 
-### constructor
+### <a id="constructor-1" name="constructor-1"></a> constructor
 
 • **new Class3**()
 
@@ -28,7 +28,7 @@
 
 ## Properties
 
-### name
+### <a id="name-1" name="name-1"></a> name
 
 • **name**: `string` = `"Class3"`
 
@@ -38,4 +38,4 @@
 
 #### Defined in
 
-[index.ts:33](https://github.com/microshine/ci-publish-to-wiki/blob/1c2fe90/src/index.ts#L33)
+[index.ts:33](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L33)

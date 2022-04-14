@@ -26,7 +26,7 @@
 
 ## Constructors
 
-### constructor
+### <a id="constructor-1" name="constructor-1"></a> constructor
 
 • **new Class1**()
 
@@ -36,7 +36,7 @@
 
 ## Properties
 
-### name
+### <a id="name-1" name="name-1"></a> name
 
 • **name**: `string` = `"Class1"`
 
@@ -46,11 +46,11 @@
 
 #### Defined in
 
-[index.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/1c2fe90/src/index.ts#L9)
+[index.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L9)
 
 ## Methods
 
-### privateMethod
+### <a id="privatemethod-1" name="privatemethod-1"></a> privateMethod
 
 ▸ **privateMethod**(`param?`): `string`
 
@@ -66,11 +66,11 @@
 
 #### Defined in
 
-[index.ts:19](https://github.com/microshine/ci-publish-to-wiki/blob/1c2fe90/src/index.ts#L19)
+[index.ts:19](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L19)
 
 ___
 
-### protectedMethod
+### <a id="protectedmethod-1" name="protectedmethod-1"></a> protectedMethod
 
 ▸ **protectedMethod**(`param?`): `string`
 
@@ -86,11 +86,11 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/1c2fe90/src/index.ts#L15)
+[index.ts:15](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L15)
 
 ___
 
-### publicMethod
+### <a id="publicmethod-1" name="publicmethod-1"></a> publicMethod
 
 ▸ **publicMethod**(`param`): `string`
 
@@ -106,4 +106,4 @@ ___
 
 #### Defined in
 
-[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/1c2fe90/src/index.ts#L11)
+[index.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L11)

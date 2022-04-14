@@ -20,16 +20,16 @@
 
 ## Constructors
 
-### constructor
+### <a id="constructor-1" name="constructor-1"></a> constructor
 
 • **new Base**()
 
 ## Properties
 
-### name
+### <a id="name-1" name="name-1"></a> name
 
 • `Readonly` `Abstract` **name**: `string`
 
 #### Defined in
 
-[index.ts:5](https://github.com/microshine/ci-publish-to-wiki/blob/1c2fe90/src/index.ts#L5)
+[index.ts:5](https://github.com/microshine/ci-publish-to-wiki/blob/1e7e2f0/src/index.ts#L5)
