@@ -49,7 +49,7 @@ The name of the object
 
 #### Defined in
 
-[Class1.ts:5](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L5)
+[Class1.ts:5](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class1.ts#L5)
 
 ## Methods
 
@@ -73,7 +73,7 @@ Usage of default parameters
 
 #### Defined in
 
-[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L28)
+[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class1.ts#L28)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Base.ts#L9)
+[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Base.ts#L9)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L11)
+[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class1.ts#L11)
 
 ___
 
@@ -131,4 +131,4 @@ ___
 
 #### Defined in
 
-[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L7)
+[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class1.ts#L7)

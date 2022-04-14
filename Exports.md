@@ -34,4 +34,4 @@ Example of generic type
 
 #### Defined in
 
-[GenericType.ts:6](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/GenericType.ts#L6)
+[GenericType.ts:6](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/GenericType.ts#L6)

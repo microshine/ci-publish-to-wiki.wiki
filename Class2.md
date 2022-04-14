@@ -59,7 +59,7 @@ The name of the object
 
 #### Defined in
 
-[Class2.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class2.ts#L18)
+[Class2.ts:18](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class2.ts#L18)
 
 ## Methods
 
@@ -87,7 +87,7 @@ Usage of default parameters
 
 #### Defined in
 
-[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L28)
+[Class1.ts:28](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class1.ts#L28)
 
 ___
 
@@ -97,8 +97,6 @@ ___
 
 Generic function declaration
 
-**`defaultvalue`** defaultValue Default value
-
 #### Type parameters
 
 | Name | Type |
@@ -107,9 +105,9 @@ Generic function declaration
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `defaultValue` | `T` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `defaultValue` | `T` | defaultValue Default value |
 
 #### Returns
 
@@ -119,7 +117,7 @@ Map with preset default value
 
 #### Defined in
 
-[Class2.ts:43](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class2.ts#L43)
+[Class2.ts:43](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class2.ts#L43)
 
 ___
 
@@ -137,7 +135,7 @@ ___
 
 #### Defined in
 
-[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Base.ts#L9)
+[Base.ts:9](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Base.ts#L9)
 
 ___
 
@@ -171,7 +169,7 @@ Returns `true` if objects are equal
 
 #### Defined in
 
-[Class2.ts:34](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class2.ts#L34)
+[Class2.ts:34](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class2.ts#L34)
 
 ___
 
@@ -195,7 +193,7 @@ ___
 
 #### Defined in
 
-[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L11)
+[Class1.ts:11](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class1.ts#L11)
 
 ___
 
@@ -219,4 +217,4 @@ ___
 
 #### Defined in
 
-[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/32d3014/src/Class1.ts#L7)
+[Class1.ts:7](https://github.com/microshine/ci-publish-to-wiki/blob/54e22cc/src/Class1.ts#L7)
